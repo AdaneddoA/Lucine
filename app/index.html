@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/logo.png" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <title>Lucine</title>
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+
+  <body>
+    <div class="app">
+      <nav id="sidebar" class="sidebar" aria-label="Componenti"></nav>
+
+      <main id="content" class="content">
+        <section id="view-diag" class="page" hidden>
+          <header class="page-head">
+            <div class="page-titles">
+              <h1>Diagnostica</h1>
+              <p class="sub">Cosa vede Windows e perché un dispositivo potrebbe non rispondere.</p>
+            </div>
+            <button id="rescan" type="button" class="btn">Riscansiona</button>
+          </header>
+          <div id="devices" class="stack" aria-live="polite"></div>
+          <p id="footer" class="muted small"></p>
+        </section>
+
+        <section id="view-settings" class="page" hidden>
+          <header class="page-head">
+            <div class="page-titles">
+              <h1>Impostazioni</h1>
+              <p class="sub">Come si comporta Lucine sul tuo PC.</p>
+            </div>
+          </header>
+          <div id="settings-body" class="stack"></div>
+        </section>
+
+        <section id="view-log" class="page" hidden>
+          <header class="page-head">
+            <div class="page-titles">
+              <h1>Log</h1>
+              <p id="log-file" class="sub mono"></p>
+            </div>
+            <div class="btn-row">
+              <button id="log-refresh" type="button" class="btn ghost">Aggiorna</button>
+              <button id="log-open" type="button" class="btn ghost">Apri cartella</button>
+            </div>
+          </header>
+          <pre id="log-view" class="log"></pre>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
